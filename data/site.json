@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "meta": {
-    "slug": "mariaged-famille-traore",
+    "slug": "famille-traore",
     "published": true,
     "lang": "fr",
-    "siteUrl": "https://bintou-gif.github.io/faire-part/",
+    "siteUrl": "https://invitation-mariages.github.io/faire-part/",
     "pageTitle": "",
     "shareTitle": "",
     "shareDescription": "",
@@ -13,8 +13,8 @@
     "unpublishedMessage": "Ce faire-part n’est pas disponible pour le moment. Merci de revenir un peu plus tard.",
     "adminLink": true,
     "showDemoBadges": true,
-    "rev": "mxgpo8xu",
-    "publishedAt": "2026-12-09T22:40:07.746Z"
+    "rev": "mxgroy3x",
+    "publishedAt": "2026-12-09T23:36:39.597Z"
   },
   "couple": {
     "groom": {
@@ -821,8 +821,8 @@
       "padBottom": 72,
       "name": "Missabougou",
       "address": "Missabougou, Bamako, Mali",
-      "lat": "",
-      "lng": "",
+      "lat": "12.632362902388175",
+      "lng": "-7.915562196304482",
       "mapLink": "https://maps.app.goo.gl/qwTBkCG4kZUvdfYx8?g_st=awb",
       "mapMode": "auto",
       "btnRoute": true,
