@@ -1,27 +1,29 @@
 {
   "schema": 1,
   "meta": {
-    "slug": "nouhoum-et-fatoumata",
+    "slug": "mariaged-famille-traore",
     "published": true,
     "lang": "fr",
-    "siteUrl": "",
+    "siteUrl": "https://bintou-gif.github.io/faire-part/",
     "pageTitle": "",
     "shareTitle": "",
     "shareDescription": "",
-    "shareImage": "",
+    "shareImage": "assets/uploads/umxf6rtsdeyq.jpg",
     "unpublishedTitle": "Faire-part momentanément indisponible",
     "unpublishedMessage": "Ce faire-part n’est pas disponible pour le moment. Merci de revenir un peu plus tard.",
     "adminLink": true,
-    "showDemoBadges": true
+    "showDemoBadges": true,
+    "rev": "mxgpo8xu",
+    "publishedAt": "2026-12-09T22:40:07.746Z"
   },
   "couple": {
     "groom": {
-      "first": "Nouhoum",
-      "last": "Diakité"
+      "first": "Nouhoun",
+      "last": "DIAKITE"
     },
     "bride": {
       "first": "Fatoumata",
-      "last": "Traoré"
+      "last": "TRAORE"
     },
     "separator": "&",
     "layout": "inline",
@@ -30,35 +32,35 @@
       {
         "enabled": true,
         "groom": {
-          "first": "Ibrahima",
-          "last": "Coulibaly"
+          "first": "Tema",
+          "last": "TRAORE"
         },
         "bride": {
-          "first": "Aminata",
-          "last": "Sidibé"
+          "first": "Oumou",
+          "last": "CAMARA"
         }
       },
       {
         "enabled": true,
         "groom": {
-          "first": "Moussa",
-          "last": "Keïta"
+          "first": "Al Hassane",
+          "last": "TRAORE"
         },
         "bride": {
-          "first": "Kadiatou",
-          "last": "Camara"
+          "first": "Lalaicha",
+          "last": "TRAORE"
         }
       }
     ]
   },
   "event": {
     "date": "2026-12-31",
-    "time": "16:00",
+    "time": "10:00",
     "timezone": "Africa/Bamako",
     "timeFormat": "compact"
   },
   "theme": {
-    "id": "emerald-gold",
+    "id": "black-gold",
     "overrides": {}
   },
   "texts": {
@@ -497,7 +499,7 @@
       "hidden": false
     },
     "gallery.title": {
-      "t": "Nos souvenirs",
+      "t": "Nos mariés... ",
       "font": "",
       "size": 100,
       "weight": 0,
@@ -511,7 +513,7 @@
       "hidden": false
     },
     "gallery.subtitle": {
-      "t": "Quelques instants de nos histoires…",
+      "t": "Allahouma baarik😍❤️",
       "font": "",
       "size": 100,
       "weight": 0,
@@ -539,7 +541,7 @@
       "hidden": false
     },
     "rsvp.title": {
-      "t": "Confirmez votre présence",
+      "t": "Serez vous présent? ",
       "font": "",
       "size": 100,
       "weight": 0,
@@ -553,7 +555,7 @@
       "hidden": false
     },
     "rsvp.intro": {
-      "t": "Merci de nous indiquer si vous serez des nôtres.",
+      "t": "Merci de nous l'indiquer.",
       "font": "",
       "size": 100,
       "weight": 0,
@@ -728,14 +730,14 @@
       "showTime": true,
       "showOrnament": true,
       "photo": {
-        "src": "assets/media/img/hero-couple.jpg",
-        "srcSm": "assets/media/img/hero-couple-sm.jpg",
+        "src": "assets/uploads/umxf6jdd4f5d.jpg",
+        "srcSm": "assets/uploads/umxf6jdd4f5d-sm.jpg",
         "alt": "Illustration de démonstration : les mariés front contre front",
         "x": 50,
         "y": 35,
         "zoom": 100,
-        "shape": "arch",
-        "demo": true
+        "shape": "oval",
+        "demo": false
       }
     },
     "verse": {
@@ -764,13 +766,14 @@
       "showReference": true,
       "showImage": true,
       "image": {
-        "src": "assets/media/img/verse-mosque.jpg",
+        "src": "",
         "alt": "Illustration de démonstration : mosquée au crépuscule",
         "x": 50,
         "y": 50,
         "zoom": 100,
         "shape": "arch",
-        "demo": true
+        "demo": false,
+        "srcSm": ""
       }
     },
     "countdown": {
@@ -820,12 +823,12 @@
       "address": "Missabougou, Bamako, Mali",
       "lat": "",
       "lng": "",
-      "mapLink": "",
+      "mapLink": "https://maps.app.goo.gl/qwTBkCG4kZUvdfYx8?g_st=awb",
       "mapMode": "auto",
       "btnRoute": true,
       "btnGoogle": true,
       "btnOther": "all",
-      "showNotes": true,
+      "showNotes": false,
       "showWelcome": true
     },
     "gallery": {
@@ -848,100 +851,98 @@
       },
       "padTop": 72,
       "padBottom": 72,
-      "layout": "carousel",
-      "autoplay": 5,
-      "cover": "g1",
+      "layout": "focus",
+      "autoplay": 1,
+      "cover": "",
       "showCaptions": true,
       "items": [
-        {
-          "id": "g1",
-          "type": "image",
-          "alt": "Deux alliances dorées sur du satin ivoire (image de démonstration)",
-          "caption": "Le début de notre histoire",
-          "demo": true,
-          "src": "assets/media/img/gal-01-alliances.jpg",
-          "srcSm": "assets/media/img/gal-01-alliances-sm.jpg"
-        },
         {
           "id": "g2",
           "type": "image",
           "alt": "Silhouettes d’un couple au coucher du soleil (image de démonstration)",
-          "caption": "Un coucher de soleil inoubliable",
-          "demo": true,
-          "src": "assets/media/img/gal-02-coucher-de-soleil.jpg",
-          "srcSm": "assets/media/img/gal-02-coucher-de-soleil-sm.jpg"
+          "caption": "Affection et Miséricorde",
+          "demo": false,
+          "src": "assets/uploads/umxgm500oikc.jpg",
+          "srcSm": "assets/uploads/umxgm500oikc-sm.jpg"
         },
         {
-          "id": "g3",
+          "id": "g1",
           "type": "image",
-          "alt": "Bouquet de roses blanches et de jasmin (image de démonstration)",
-          "caption": "Les fleurs de notre jour",
-          "demo": true,
-          "src": "assets/media/img/gal-03-bouquet.jpg",
-          "srcSm": "assets/media/img/gal-03-bouquet-sm.jpg"
-        },
-        {
-          "id": "g4",
-          "type": "video",
-          "alt": "Pétales de roses qui tombent doucement (image de démonstration)",
-          "caption": "Une pluie de pétales",
-          "demo": true,
-          "src": "assets/media/video/vid-02-petales.mp4",
-          "poster": "assets/media/video/vid-02-petales.jpg"
+          "alt": "Deux alliances dorées sur du satin ivoire (image de démonstration)",
+          "caption": "Couple DIAKITE❤️",
+          "demo": false,
+          "src": "assets/uploads/umxgl6jr6xfs.jpg",
+          "srcSm": "assets/uploads/umxgl6jr6xfs-sm.jpg"
         },
         {
           "id": "g5",
           "type": "image",
           "alt": "Mosquée à l’heure dorée (image de démonstration)",
           "caption": "Sous la bénédiction d’Allah",
-          "demo": true,
-          "src": "assets/media/img/gal-05-mosquee.jpg",
-          "srcSm": "assets/media/img/gal-05-mosquee-sm.jpg"
+          "demo": false,
+          "src": "assets/uploads/umxgls2s95f8.jpg",
+          "srcSm": "assets/uploads/umxgls2s95f8-sm.jpg"
         },
         {
-          "id": "g6",
+          "id": "g_mxgmeog6tcgy1",
           "type": "image",
-          "alt": "Promenade d’un couple dans un jardin (image de démonstration)",
-          "caption": "Main dans la main",
-          "demo": true,
-          "src": "assets/media/img/gal-04-promenade.jpg",
-          "srcSm": "assets/media/img/gal-04-promenade-sm.jpg"
+          "src": "assets/uploads/umxgmeoe0hyk.jpg",
+          "srcSm": "assets/uploads/umxgmeoe0hyk-sm.jpg",
+          "alt": "",
+          "caption": "🤍💍"
         },
         {
-          "id": "g7",
-          "type": "video",
-          "alt": "Lanternes allumées dans la nuit (image de démonstration)",
-          "caption": "Les lumières de la soirée",
-          "demo": true,
-          "src": "assets/media/video/vid-01-lanternes.mp4",
-          "poster": "assets/media/video/vid-01-lanternes.jpg"
-        },
-        {
-          "id": "g8",
+          "id": "g_mxgnh5jh28f33",
           "type": "image",
-          "alt": "Rangée de lanternes orientales (image de démonstration)",
-          "caption": "Une atmosphère féerique",
-          "demo": true,
-          "src": "assets/media/img/gal-06-lanternes.jpg",
-          "srcSm": "assets/media/img/gal-06-lanternes-sm.jpg"
+          "src": "assets/uploads/umxgnh5c26iw.jpg",
+          "srcSm": "assets/uploads/umxgnh5c26iw-sm.jpg",
+          "alt": "",
+          "caption": "Oumou Ka Pain😏"
+        },
+        {
+          "id": "g3",
+          "type": "image",
+          "alt": "Bouquet de roses blanches et de jasmin (image de démonstration)",
+          "caption": "Mrs TRAORE 😍",
+          "demo": false,
+          "src": "assets/uploads/umxglc4cum3p.jpg",
+          "srcSm": "assets/uploads/umxglc4cum3p-sm.jpg"
         },
         {
           "id": "g9",
           "type": "image",
           "alt": "Roses crème et dorures (image de démonstration)",
-          "caption": "Élégance et douceur",
-          "demo": true,
-          "src": "assets/media/img/gal-07-roses-or.jpg",
-          "srcSm": "assets/media/img/gal-07-roses-or-sm.jpg"
+          "caption": "Élégance et douceur🥰",
+          "demo": false,
+          "src": "assets/uploads/umxglvtu2259.jpg",
+          "srcSm": "assets/uploads/umxglvtu2259-sm.jpg"
         },
         {
           "id": "g10",
           "type": "image",
           "alt": "Enveloppe, rose et ruban doré (image de démonstration)",
-          "caption": "Notre invitation",
-          "demo": true,
-          "src": "assets/media/img/gal-08-invitation.jpg",
-          "srcSm": "assets/media/img/gal-08-invitation-sm.jpg"
+          "caption": "🤍💍",
+          "demo": false,
+          "src": "assets/uploads/umxgmjzb37yg.jpg",
+          "srcSm": "assets/uploads/umxgmjzb37yg-sm.jpg"
+        },
+        {
+          "id": "g6",
+          "type": "image",
+          "alt": "Promenade d’un couple dans un jardin (image de démonstration)",
+          "caption": "Mme TRAORE💍",
+          "demo": false,
+          "src": "assets/uploads/umxglgo8gwdz.jpg",
+          "srcSm": "assets/uploads/umxglgo8gwdz-sm.jpg"
+        },
+        {
+          "id": "g8",
+          "type": "image",
+          "alt": "Rangée de lanternes orientales (image de démonstration)",
+          "caption": "Mr TRAORE",
+          "demo": false,
+          "src": "assets/uploads/umxgljb8p5zm.jpg",
+          "srcSm": "assets/uploads/umxgljb8p5zm-sm.jpg"
         }
       ]
     },
@@ -965,7 +966,7 @@
       },
       "padTop": 72,
       "padBottom": 72,
-      "deadline": "2026-12-24",
+      "deadline": "2026-12-30",
       "demoNotice": true,
       "fields": {
         "name": {
@@ -976,7 +977,7 @@
         "attendance": {
           "enabled": true,
           "required": true,
-          "label": "Serez-vous présent(e) ?",
+          "label": "Serez vous des nôtres ?",
           "yes": "Oui, avec joie",
           "no": "Non, malheureusement"
         },
@@ -984,7 +985,7 @@
           "enabled": true,
           "required": false,
           "label": "Nombre de personnes (vous inclus)",
-          "max": 6
+          "max": 30
         },
         "companions": {
           "enabled": false,
@@ -999,8 +1000,8 @@
         "message": {
           "enabled": true,
           "required": false,
-          "label": "Un message pour les mariés",
-          "max": 500
+          "label": "Un message pour les mariés (ça nous fera plaisir🥰)",
+          "max": 1000
         }
       },
       "events": [
@@ -1014,12 +1015,12 @@
         }
       ],
       "backend": {
-        "type": "local",
+        "type": "apps-script",
         "url": ""
       },
       "whatsapp": {
         "enabled": true,
-        "number": "",
+        "number": "+212 678887608",
         "template": "Bonjour, je confirme ma présence au mariage de {maries} le {date} à {lieu}.\nNom : {nom}\nNombre de personnes : {nombre}"
       },
       "antispam": {
@@ -1054,11 +1055,11 @@
   },
   "intro": {
     "enabled": true,
-    "style": "envelope",
+    "style": "gatefold",
     "skipButton": true,
     "simpleOption": true,
     "bg": {
-      "image": "assets/media/img/intro-bg.jpg",
+      "image": "assets/uploads/umxf6yp90jqf.jpg",
       "imageWide": "assets/media/img/intro-bg-wide.jpg",
       "overlay": 0.35,
       "color": ""
