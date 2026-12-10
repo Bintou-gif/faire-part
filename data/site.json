@@ -13,8 +13,8 @@
     "unpublishedMessage": "Ce faire-part n’est pas disponible pour le moment. Merci de revenir un peu plus tard.",
     "adminLink": true,
     "showDemoBadges": true,
-    "rev": "mxgroy3x",
-    "publishedAt": "2026-12-09T23:36:39.597Z"
+    "rev": "mxhk8ios",
+    "publishedAt": "2026-12-10T12:55:41.980Z"
   },
   "couple": {
     "groom": {
@@ -1016,10 +1016,10 @@
       ],
       "backend": {
         "type": "apps-script",
-        "url": ""
+        "url": "https://script.google.com/macros/s/AKfycbxvUXuOxRgMwueEICHe5HmAdQJ4l-sWjvDEZKBFcSOlT-Sd_20z5B4ut2gIQoQoVxKf/exec"
       },
       "whatsapp": {
-        "enabled": true,
+        "enabled": false,
         "number": "+212 678887608",
         "template": "Bonjour, je confirme ma présence au mariage de {maries} le {date} à {lieu}.\nNom : {nom}\nNombre de personnes : {nombre}"
       },
