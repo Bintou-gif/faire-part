@@ -153,7 +153,10 @@
             });
           });
           return p.then(function () {
-            Object.keys(existing).forEach(function (path) { if (/^assets\/uploads\//.test(path) && !keep[path]) tree.push({ path: path, mode: '100644', type: 'blob', sha: null }); });   // nettoie les médias devenus inutiles
+            // nettoie les médias devenus inutiles — mais JAMAIS ceux que la configuration publiée référence encore
+            // (cas d'un brouillon rechargé depuis la version en ligne : les médias y sont déjà des chemins, pas des références locales)
+            var used = {}; (JSON.stringify(built.cfg).match(/assets\/uploads\/[A-Za-z0-9._-]+/g) || []).forEach(function (u) { used[u] = 1; });
+            Object.keys(existing).forEach(function (path) { if (/^assets\/uploads\//.test(path) && !keep[path] && !used[path]) tree.push({ path: path, mode: '100644', type: 'blob', sha: null }); });
             say('Création de la version…');
             return api('POST', rp + '/git/trees', { base_tree: baseTree, tree: tree }, token);
           });
