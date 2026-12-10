@@ -13,8 +13,8 @@
     "unpublishedMessage": "Ce faire-part n’est pas disponible pour le moment. Merci de revenir un peu plus tard.",
     "adminLink": true,
     "showDemoBadges": true,
-    "rev": "mxhk8ios",
-    "publishedAt": "2026-12-10T12:55:41.980Z"
+    "rev": "mxhqyoes",
+    "publishedAt": "2026-12-10T16:04:00.148Z"
   },
   "couple": {
     "groom": {
@@ -1115,18 +1115,18 @@
   },
   "music": {
     "enabled": true,
-    "volume": 0.5,
+    "volume": 0.3,
     "loop": true,
     "startOnOpen": true,
     "topButton": true,
     "strip": true,
     "intro": {
-      "src": "assets/media/audio/nuit-d-orient.mp3",
+      "src": "",
       "title": "Nuit d’Orient"
     },
     "main": {
-      "src": "assets/media/audio/jardin-de-roses.mp3",
-      "title": "Jardin de roses"
+      "src": "assets/uploads/umxhqvbg34x9.mp3",
+      "title": "son1"
     },
     "chime": "assets/media/audio/chime-ouverture.mp3"
   },
