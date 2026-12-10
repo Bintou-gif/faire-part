@@ -84,7 +84,7 @@
   }
   function getConfig() { return S.get('kv', 'gh').then(function (c) { var d = detect(); return Object.assign({}, d, c || {}); }); }
   function saveConfig(c) { return S.set('kv', 'gh', c); }
-  function pageUrl(cfg, gh) { var base = (cfg.meta.siteUrl || gh.siteUrl || '').replace(/\/?$/, '/'); return base + 'mariage/' + cfg.meta.slug + '/'; }
+  function pageUrl(cfg, gh) { var base = (gh.siteUrl || cfg.meta.siteUrl || '').replace(/\/?$/, '/');   /* l'adresse actuelle du dépôt prime sur celle d'une ancienne publication (compte renommé, déplacement) */ return base + 'mariage/' + cfg.meta.slug + '/'; }
 
   /* ---------- fabrication des fichiers du site ---------- */
   /** Retourne { cfg, files:[{path,text|blob}], map:{ref→chemin}, pageUrl, siteUrl } à partir du brouillon */
@@ -153,10 +153,8 @@
             });
           });
           return p.then(function () {
-            // nettoie les médias devenus inutiles — mais JAMAIS ceux que la configuration publiée référence encore
-            // (cas d'un brouillon rechargé depuis la version en ligne : les médias y sont déjà des chemins, pas des références locales)
-            var used = {}; (JSON.stringify(built.cfg).match(/assets\/uploads\/[A-Za-z0-9._-]+/g) || []).forEach(function (u) { used[u] = 1; });
-            Object.keys(existing).forEach(function (path) { if (/^assets\/uploads\//.test(path) && !keep[path] && !used[path]) tree.push({ path: path, mode: '100644', type: 'blob', sha: null }); });
+            // SAFE-UPLOADS-3 : la publication ne supprime JAMAIS aucun fichier de assets/uploads/ (photos, vidéos, musiques).
+            // Un fichier devenu inutile ne coûte presque rien ; en supprimer un utilisé à tort ferait disparaître vos photos du site.
             say('Création de la version…');
             return api('POST', rp + '/git/trees', { base_tree: baseTree, tree: tree }, token);
           });
