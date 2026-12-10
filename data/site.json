@@ -13,8 +13,8 @@
     "unpublishedMessage": "Ce faire-part n’est pas disponible pour le moment. Merci de revenir un peu plus tard.",
     "adminLink": true,
     "showDemoBadges": true,
-    "rev": "mxhqyoes",
-    "publishedAt": "2026-12-10T16:04:00.148Z"
+    "rev": "mxhr3at4",
+    "publishedAt": "2026-12-10T16:07:35.800Z"
   },
   "couple": {
     "groom": {
@@ -1128,7 +1128,7 @@
       "src": "assets/uploads/umxhqvbg34x9.mp3",
       "title": "son1"
     },
-    "chime": "assets/media/audio/chime-ouverture.mp3"
+    "chime": ""
   },
   "anim": {
     "petals": true,
